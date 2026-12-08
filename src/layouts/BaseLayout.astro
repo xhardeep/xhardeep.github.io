@@ -65,10 +65,11 @@ const {
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 	</head>
 	<body>
+		<div class="ambient-grid" aria-hidden="true"></div>
 		<header class="site-header">
       <div class="container-wide">
         <div class="site-title">
-          <a href="/">Hardeep</a>
+          <a href="/" aria-label="Hardeep home"><span class="site-mark">HX</span><span>Hardeep</span></a>
         </div>
         <button class="menu-toggle" aria-label="Toggle menu">
           <span></span>
@@ -76,7 +77,8 @@ const {
           <span></span>
         </button>
         <nav class="site-nav">
-          <a href="/archive">Archive</a>
+          <span class="nav-status"><span class="status-dot"></span>online</span>
+          <a href="/archive">Archive <span class="nav-arrow">↗</span></a>
           <a href="https://x.com/xhardeep" target="_blank" rel="noopener noreferrer">Twitter</a>
         </nav>
       </div>
