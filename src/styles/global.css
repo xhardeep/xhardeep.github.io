@@ -348,13 +348,13 @@ pre code {
   --wp--preset--color--background: #ffffff;
 }
 
-body { background: #ffffff; color: #242424; font-family: Arial, Helvetica, sans-serif; }
+body { background: #ffffff; color: #242424; font-family: 'Inter', Arial, Helvetica, sans-serif; }
 a { color: #242424; }
 a:hover { color: #777777; text-shadow: none; }
 h1:hover, .post-title:hover, .site-title a:hover { color: #242424; }
-.site-title { font-family: Arial, Helvetica, sans-serif; font-weight: 500; }
+.site-title { font-family: 'Inter', Arial, Helvetica, sans-serif; font-weight: 500; }
 .site-title a { color: #242424; letter-spacing: -0.03em; }
-.site-nav { font-family: Arial, Helvetica, sans-serif; font-weight: 400; text-transform: none; }
+.site-nav { font-family: 'Inter', Arial, Helvetica, sans-serif; font-weight: 400; text-transform: none; }
 .site-nav a { color: #9b9b9b; }
 .site-nav a:hover { color: #242424; }
 .podcast-bar { font-family: Arial, Helvetica, sans-serif; color: #a0a0a0; }
@@ -367,3 +367,47 @@ h1:hover, .post-title:hover, .site-title a:hover { color: #242424; }
 .post-date { color: #a0a0a0; }
 .post-title { font-weight: 500; }
 .post-content h2, .post-content h3 { color: #242424; }
+
+/* Homepage list: title left, date right, like the reference layout. */
+.home-post-list .post-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 0;
+  padding: 6px 0;
+  border: 0;
+}
+
+.home-post-list .post-item-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 400;
+}
+
+.home-post-list .post-date {
+  flex: 0 0 auto;
+  color: #9b9b9b;
+  font-family: inherit;
+  font-size: 1.08rem;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.home-post-list .post-excerpt { display: none; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --wp--preset--color--primary: #eeeeee;
+    --wp--preset--color--secondary: #969696;
+    --wp--preset--color--foreground: #eeeeee;
+    --wp--preset--color--background: #171717;
+  }
+
+  body { background: #171717; color: #eeeeee; }
+  a, .site-title a, .post-item-title a, .podcast-link { color: #eeeeee; }
+  a:hover, .site-nav a:hover, .post-item-title a:hover { color: #bdbdbd; }
+  .site-nav a, .podcast-bar, .post-excerpt, .post-date, .home-post-list .post-date { color: #969696; }
+  .menu-toggle span { background-color: #eeeeee; }
+}

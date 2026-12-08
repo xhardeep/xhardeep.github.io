@@ -14,7 +14,7 @@ const posts = (await getCollection('posts')).sort(
       <a href="https://open.spotify.com/show/55eSxT2jmp7cNsekMoX1oO?si=dc0452fa0e774b75" class="podcast-link" target="_blank" rel="noopener noreferrer">Spotify</a>
       <a href="https://youtube.com/@xhardeep" class="podcast-link" target="_blank" rel="noopener noreferrer">YouTube</a>
     </div>
-		<ul class="post-list">
+		<ul class="post-list home-post-list">
 			{
 				posts.map((post) => (
 					<li class="post-item">
@@ -23,9 +23,8 @@ const posts = (await getCollection('posts')).sort(
 						</h2>
 						<div class="post-date">
 							{post.data.date.toLocaleDateString('en-US', {
+								month: 'short',
 								year: 'numeric',
-								month: 'long',
-								day: 'numeric',
 							})}
 						</div>
 						<p class="post-excerpt">{post.data.description}</p>
