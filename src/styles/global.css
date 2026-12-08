@@ -409,5 +409,6 @@ h1:hover, .post-title:hover, .site-title a:hover { color: #242424; }
   a, .site-title a, .post-item-title a, .podcast-link { color: #eeeeee; }
   a:hover, .site-nav a:hover, .post-item-title a:hover { color: #bdbdbd; }
   .site-nav a, .podcast-bar, .post-excerpt, .post-date, .home-post-list .post-date { color: #969696; }
+  .post-content h2, .post-content h3 { color: #eeeeee; }
   .menu-toggle span { background-color: #eeeeee; }
 }
