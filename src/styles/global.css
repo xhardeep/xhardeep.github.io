@@ -340,68 +340,30 @@ pre code {
   height: 152px;
 }
 
-/* Minimal editorial layer inspired by text-first personal sites. */
+/* Minimal editorial treatment; the existing layout and spacing stay intact. */
 :root {
-  --wp--preset--color--primary: #111111;
-  --wp--preset--color--secondary: #777777;
-  --wp--preset--color--foreground: #111111;
-  --wp--preset--color--background: #f7f7f4;
-  --content-width: 720px;
-  --wide-width: 920px;
+  --wp--preset--color--primary: #242424;
+  --wp--preset--color--secondary: #a0a0a0;
+  --wp--preset--color--foreground: #242424;
+  --wp--preset--color--background: #ffffff;
 }
 
-body {
-  background: var(--wp--preset--color--background);
-  color: var(--wp--preset--color--foreground);
-  font-size: 0.98rem;
-  line-height: 1.55;
-}
-
-.site-header { padding: 34px 0 28px; border-bottom: 0; }
-.site-title a { color: var(--wp--preset--color--foreground); letter-spacing: -0.02em; }
-.site-nav { gap: 18px; font-size: 0.82rem; text-transform: none; font-weight: 400; }
-.site-nav a { color: var(--wp--preset--color--secondary); }
-.site-nav a:hover { color: var(--wp--preset--color--foreground); }
-
-.podcast-bar {
-  gap: 18px;
-  margin: 8px 0 42px;
-  padding: 0 0 16px;
-  border: 0;
-  border-bottom: 1px solid #d8d8d3;
-  background: transparent;
-  font-size: 0.82rem;
-}
-.podcast-label { color: var(--wp--preset--color--secondary); font-weight: 400; }
-.podcast-link { color: var(--wp--preset--color--foreground); font-weight: 400; }
-.podcast-link:hover { color: var(--wp--preset--color--secondary); }
-
-.post-item {
-  margin-bottom: 0;
-  padding: 21px 0 24px;
-  border: 0;
-  border-bottom: 1px solid #deded9;
-  background: transparent;
-}
-.post-item:hover { transform: none; border-color: #deded9; background: transparent; }
-.post-item-title { font-size: 1.25rem; font-weight: 500; }
-.post-item-title a::after { content: ''; }
-.post-item-title a { color: var(--wp--preset--color--foreground); }
-.post-item-title a:hover { color: var(--wp--preset--color--secondary); }
-.post-date { color: var(--wp--preset--color--secondary); font-size: 0.75rem; letter-spacing: 0.04em; }
-.post-excerpt { color: var(--wp--preset--color--secondary); font-size: 0.94rem; }
-
-.post-header { margin: 24px 0 42px; padding-bottom: 22px; border-bottom: 1px solid #deded9; }
-.post-title { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 600; }
-.post-content { max-width: 650px; font-size: 1.03rem; }
-.post-content h2, .post-content h3 { color: var(--wp--preset--color--foreground); }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --wp--preset--color--primary: #eeeeeb;
-    --wp--preset--color--secondary: #969690;
-    --wp--preset--color--foreground: #eeeeeb;
-    --wp--preset--color--background: #171714;
-  }
-  .podcast-bar, .post-header, .post-item { border-color: #373733; }
-}
+body { background: #ffffff; color: #242424; font-family: Arial, Helvetica, sans-serif; }
+a { color: #242424; }
+a:hover { color: #777777; text-shadow: none; }
+h1:hover, .post-title:hover, .site-title a:hover { color: #242424; }
+.site-title { font-family: Arial, Helvetica, sans-serif; font-weight: 500; }
+.site-title a { color: #242424; letter-spacing: -0.03em; }
+.site-nav { font-family: Arial, Helvetica, sans-serif; font-weight: 400; text-transform: none; }
+.site-nav a { color: #9b9b9b; }
+.site-nav a:hover { color: #242424; }
+.podcast-bar { font-family: Arial, Helvetica, sans-serif; color: #a0a0a0; }
+.podcast-link { color: #242424; font-weight: 400; }
+.podcast-link:hover { color: #777777; }
+.post-item-title { font-weight: 500; }
+.post-item-title a { color: #242424; }
+.post-item-title a:hover { color: #777777; }
+.post-excerpt { color: #a0a0a0; }
+.post-date { color: #a0a0a0; }
+.post-title { font-weight: 500; }
+.post-content h2, .post-content h3 { color: #242424; }
