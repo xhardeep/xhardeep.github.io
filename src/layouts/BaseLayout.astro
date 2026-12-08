@@ -8,9 +8,9 @@ interface Props {
   canonicalURL?: string;
 }
 
-const { 
-  title, 
-  description = "Hardeep's personal blog about technology, thinking, and life.", 
+const {
+  title,
+  description = "Hardeep's personal blog about technology, thinking, and life.",
   image = "/newgalaxy.jpg",
   canonicalURL = new URL(Astro.url.pathname, Astro.site).toString()
 } = Astro.props;
@@ -65,11 +65,10 @@ const {
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 	</head>
 	<body>
-		<div class="ambient-grid" aria-hidden="true"></div>
 		<header class="site-header">
       <div class="container-wide">
         <div class="site-title">
-          <a href="/" aria-label="Hardeep home"><span class="site-mark">HX</span><span>Hardeep</span></a>
+          <a href="/">Hardeep</a>
         </div>
         <button class="menu-toggle" aria-label="Toggle menu">
           <span></span>
@@ -77,13 +76,12 @@ const {
           <span></span>
         </button>
         <nav class="site-nav">
-          <span class="nav-status"><span class="status-dot"></span>online</span>
-          <a href="/archive">Archive <span class="nav-arrow">↗</span></a>
+          <a href="/archive">Archive</a>
           <a href="https://x.com/xhardeep" target="_blank" rel="noopener noreferrer">Twitter</a>
         </nav>
       </div>
     </header>
-    
+
     <div style="height: 50px;"></div>
 
 		<slot />
@@ -93,7 +91,7 @@ const {
     <script>
       const menuToggle = document.querySelector('.menu-toggle');
       const siteNav = document.querySelector('.site-nav');
-      
+
       menuToggle?.addEventListener('click', () => {
         siteNav?.classList.toggle('is-active');
         menuToggle?.classList.toggle('is-active');
