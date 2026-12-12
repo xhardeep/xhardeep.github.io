@@ -14,6 +14,20 @@ const {
   image = "/newgalaxy.jpg",
   canonicalURL = new URL(Astro.url.pathname, Astro.site).toString()
 } = Astro.props;
+
+const seededRandom = (seed: number) => {
+  const value = Math.sin(seed * 12.9898) * 43758.5453;
+  return value - Math.floor(value);
+};
+
+const navMotes = Array.from({ length: 50 }, (_, index) => ({
+  x: seededRandom(index + 1) * 100,
+  y: seededRandom(index + 31) * 100,
+  delay: -(seededRandom(index + 61) * 12),
+  duration: 7 + seededRandom(index + 91) * 10,
+  dx: (seededRandom(index + 121) - 0.5) * 38,
+  dy: (seededRandom(index + 151) - 0.5) * 22,
+}));
 ---
 
 <!doctype html>
@@ -66,9 +80,20 @@ const {
 	</head>
 	<body>
 		<header class="site-header">
+      <div class="nav-motes" aria-hidden="true">
+        {navMotes.map((mote) => (
+          <span
+            class="nav-mote"
+            style={`--x:${mote.x.toFixed(2)}%;--y:${mote.y.toFixed(2)}%;--delay:${mote.delay.toFixed(2)}s;--duration:${mote.duration.toFixed(2)}s;--dx:${mote.dx.toFixed(1)}px;--dy:${mote.dy.toFixed(1)}px;`}
+          ></span>
+        ))}
+      </div>
       <div class="container-wide">
         <div class="site-title">
           <a href="/">Hardeep</a>
+          <span class="peacock-feather-frame" aria-hidden="true">
+            <img class="peacock-feather" src="/peacock-wing.png" alt="" />
+          </span>
         </div>
         <button class="menu-toggle" aria-label="Toggle menu">
           <span></span>
