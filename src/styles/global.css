@@ -361,6 +361,10 @@ pre code {
   font-size: 0.95rem;
 }
 
+.post-content {
+  padding-bottom: 120px;
+}
+
 .post-content img {
   max-width: 100%;
   height: auto;
