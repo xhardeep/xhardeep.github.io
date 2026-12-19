@@ -373,9 +373,14 @@ pre code {
 
 /* One line of space before and after each diagram. The SVGs sit inline
    inside a paragraph, so they need display:block for the vertical
-   margins to apply. 1.55em matches body line-height: 1.55. */
+   margins to apply. 1.55em matches body line-height: 1.55.
+   max-width/height:auto shrink diagrams to the column width on narrow
+   screens instead of overflowing and clipping at the right edge
+   (the authored width is 389px, wider than a phone's content box). */
 .post-content svg {
   display: block;
+  max-width: 100%;
+  height: auto;
   margin-block: 1.55em;
 }
 
