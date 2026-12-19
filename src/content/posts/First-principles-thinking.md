@@ -1,10 +1,9 @@
 ---
-title: "First principles thinking"
+title: "How to solve any problem"
 description: "A practical guide to breaking problems down to facts and reasoning from first principles."
 date: "2026-12-19"
 ---
 
-# How to solve any problem
 Most people solve their problems by copying.It stops working when a problem is hard, new or stuck.When you copy someone's answer, you also copy every assumption they went through, including the wrong ones.
 # First principle thinking
 First principle thinking is a habit of *breaking a problem down to few things are true* and building your answer up from there instead.

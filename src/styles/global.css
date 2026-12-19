@@ -371,6 +371,14 @@ pre code {
   border-radius: 8px;
 }
 
+/* One line of space before and after each diagram. The SVGs sit inline
+   inside a paragraph, so they need display:block for the vertical
+   margins to apply. 1.55em matches body line-height: 1.55. */
+.post-content svg {
+  display: block;
+  margin-block: 1.55em;
+}
+
 .embed-container {
   position: relative;
   padding-bottom: 56.25%; /* 16:9 aspect ratio */
@@ -465,6 +473,19 @@ h1:hover, .post-title:hover, .site-title a:hover { color: #242424; }
   a:hover, .site-nav a:hover, .post-item-title a:hover { color: #bdbdbd; }
   .site-nav a, .podcast-bar, .post-excerpt, .post-date, .home-post-list .post-date { color: #969696; }
   .post-content h2, .post-content h3 { color: #eeeeee; }
+  /* Post images/diagrams are authored on white (inline Excalidraw SVGs have a
+     white background rect), so invert them in dark mode. hue-rotate(180deg)
+     after invert keeps hues recognizable: red stays reddish, blue stays blue,
+     instead of red->cyan / blue->orange with a plain invert.
+     invert(0.91) rather than invert(1) so the authored white lands on the
+     site's dark background (#171717: 9% of 255 ≈ 23) instead of pure black,
+     and the diagram blends into the page with no visible panel edge.
+     Add class="no-invert" to an <img> to opt a photo out. */
+  .post-content img:not(.no-invert),
+  .post-content svg:not(.no-invert) {
+    filter: invert(0.91) hue-rotate(180deg);
+    border-radius: 8px;
+  }
   .menu-toggle span { background-color: #eeeeee; }
   .nav-mote {
     background: #ffd978;
